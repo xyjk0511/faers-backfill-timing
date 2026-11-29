@@ -1,0 +1,42 @@
+{
+  "schema_version": 2,
+  "project": "p03-faers",
+  "status": "TEMPLATE_ONLY_NOT_FOR_RELEASE",
+  "prereg_seal_sha256": "<TO_BE_FILLED_BY_AUTHOR_AFTER_SEAL>",
+  "acceptance_sha256": "<TO_BE_FILLED_BY_AUTHOR_AFTER_EXTERNAL_ACCEPTANCE>",
+  "frozen_input_manifest_sha256": "<TO_BE_FILLED_BY_AUTHOR_AFTER_MANIFEST_FREEZE>",
+  "frozen_packages_tsv_sha256": "<TO_BE_FILLED_BY_AUTHOR_FROM_FROZEN_TSV>",
+  "approved_stages": [
+    "ingest",
+    "frame",
+    "risk_set",
+    "sample",
+    "estimate",
+    "descriptive",
+    "sensitivity",
+    "full",
+    "timing"
+  ],
+  "incomplete_items": [],
+  "pending_author_decisions": [
+    {
+      "id": "rxnorm_dictionary_freeze",
+      "description": "第 6 版 PREREG.md 已取消 RxNorm 替代词典敏感性分析（§成分化、§描述性分析）；保持未解决，使该子阶段在真实模式下始终拒绝、只输出阻塞标记",
+      "blocks_stages": [
+        "sensitivity:rxnorm_dictionary"
+      ],
+      "resolved": false
+    },
+    {
+      "id": "sensitivity_2_3_7_unspecified_definitions",
+      "description": "敏感性第 2 项（Woolf/PRR/IC025 零格、a>=3 与近似系数）、第 3 项（替代日期无效回退 entry_g）、第 7 项（从未达阈对是否入分母）尚未在 PREREG.md 写定，见 analysis/SPEC_QUESTIONS_CODE.md；在作者写进预注册并解除阻塞前禁止真实模式运行这三项敏感性",
+      "blocks_stages": [
+        "sensitivity:threshold_ROR_CI_PRR_IC025_consecutive",
+        "sensitivity:date_event_dt_rept_dt",
+        "sensitivity:report_before_first_cross_subset"
+      ],
+      "resolved": true,
+      "resolution": "第 6 版 PREREG.md §描述性分析“三项敏感性分析的计算口径”已写定第 2、3、7 项（2026-11-26）"
+    }
+  ]
+}

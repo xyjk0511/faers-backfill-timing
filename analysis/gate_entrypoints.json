@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "project": "p03-faers",
+  "authorizer": "gate.authorize",
+  "entrypoints": [
+    {
+      "module": "parse",
+      "symbol": "iter_member_rows",
+      "category": "read_package",
+      "requires_grant": true
+    },
+    {
+      "module": "parse",
+      "symbol": "parse_table",
+      "category": "read_package",
+      "requires_grant": true
+    },
+    {
+      "module": "parse",
+      "symbol": "iter_table",
+      "category": "read_package",
+      "requires_grant": true
+    },
+    {
+      "module": "parse",
+      "symbol": "iter_deletion_ids",
+      "category": "read_package",
+      "requires_grant": true
+    },
+    {
+      "module": "parse",
+      "symbol": "IngredientMap.load",
+      "category": "read_aux",
+      "requires_grant": true
+    },
+    {
+      "module": "states",
+      "symbol": "CaseStore.ingest_package",
+      "category": "ingest_package",
+      "requires_grant": true
+    },
+    {
+      "module": "run_main",
+      "symbol": "load_exclusion",
+      "category": "read_aux",
+      "requires_grant": true
+    },
+    {
+      "module": "run_main",
+      "symbol": "load_harpaz_reference",
+      "category": "read_aux",
+      "requires_grant": true
+    },
+    {
+      "module": "run_main",
+      "symbol": "verify_manifest",
+      "category": "manifest_verify",
+      "requires_grant": true
+    },
+    {
+      "module": "run_main",
+      "symbol": "run",
+      "category": "pipeline_entry",
+      "requires_grant": false
+    },
+    {
+      "module": "run_main",
+      "symbol": "_timing_run",
+      "category": "timing_entry",
+      "requires_grant": true
+    },
+    {
+      "module": "run_main",
+      "symbol": "summarize_committed_bundle",
+      "category": "bundle_summarizer",
+      "requires_grant": true
+    },
+    {
+      "module": "sensitivity",
+      "symbol": "run_sensitivity",
+      "category": "sensitivity_entry",
+      "requires_grant": true
+    }
+  ]
+}

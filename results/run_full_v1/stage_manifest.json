@@ -1,0 +1,18 @@
+{
+ "artifacts": {
+  "analysis_sample.tsv": {
+   "sha256": "b0b06a3053b7c92a96306423e5d9d1a829e2f94c9b833d3fa7a34a5e65c5a8ad",
+   "size_bytes": 12920
+  },
+  "frame_F.tsv": {
+   "sha256": "1716b17d228e4339ad69c08de55fcc9cfbc38fe8f6da6408734317b8481773a7",
+   "size_bytes": 107029082
+  },
+  "risk_set_U.tsv": {
+   "sha256": "67f806134482d3837535450618e65f57a4a7ddcf2a028168abd6656f52c931d1",
+   "size_bytes": 77157608
+  }
+ },
+ "mode": "real",
+ "run_id": "4f956b3ed99035bc632063424e599da92efdf94711d2dba27a29da85101bccce"
+}

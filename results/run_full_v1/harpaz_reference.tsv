@@ -1,0 +1,136 @@
+drug_concept_name	diana_ingredients	event_concept_name	label	n_pts	Q_A	Q_B	Q_Bp	delta
+Alfuzosin	alfuzosin	Movement disorders	negative	57	45	45	45	0
+Alfuzosin	alfuzosin	Thrombocytopenia	positive	10	1	1	1	0
+Amphetamine	amfetamine	Hemophilia A	negative	5	45	45	45	0
+Amphetamine	amfetamine	Nephrotic Syndrome	negative	9	45	45	45	0
+Amphetamine	amfetamine	Peripheral vascular disorder	positive	9	4	4	4	0
+Amphetamine	amfetamine	Priapism	positive	4	45	1	45	44
+Anastrozole	anastrozole	Hypercalcemia	positive	4	1	1	1	0
+Anastrozole	anastrozole	Priapism	negative	4	45	45	45	0
+Anastrozole	anastrozole	Thrombocytopenia	negative	10	28	27	27	1
+Atazanavir	atazanavir	Anaphylaxis	negative	6	45	45	45	0
+Atazanavir	atazanavir	Interstitial nephritis	positive	1	1	1	1	0
+Clopidogrel	clopidogrel	Biliary tract disorders	negative	4	45	45	45	0
+Clopidogrel	clopidogrel	Drug reaction with eosinophilia and systemic symptoms (DRESS)	positive	4	45	45	45	0
+Clopidogrel	clopidogrel	Eosinophilic pneumonia	positive	14	45	45	45	0
+Clopidogrel	clopidogrel	Hemophilia A	positive	5	1	1	1	0
+Clopidogrel	clopidogrel	Hypercalcemia	negative	4	45	45	45	0
+Clopidogrel	clopidogrel	Priapism	negative	4	45	45	45	0
+Clozapine	clozapine	Nocturnal enuresis	positive	2	1	1	1	0
+Clozapine	clozapine	Peripheral vascular disorder	negative	9	45	45	45	0
+Dalfampridine	fampridine	Anaphylaxis	positive	6	45	45	45	0
+Dalfampridine	fampridine	Coronary Heart Disease	negative	10	45	45	45	0
+Dalfampridine	fampridine	Liver damage	negative	44	45	45	45	0
+Dexmethylphenidate	dexmethylphenidate	Interstitial nephritis	negative	1	45	45	45	0
+Dexmethylphenidate	dexmethylphenidate	Peripheral vascular disorder	positive	9	45	45	45	0
+Dexmethylphenidate	dexmethylphenidate	Priapism	positive	4	1	1	1	0
+Dexmethylphenidate	dexmethylphenidate	Severely depressed HDL cholesterol	negative	7	45	45	45	0
+Dextroamphetamine	dexamfetamine	Nightmares	negative	2	4	4	4	0
+Dextroamphetamine	dexamfetamine	Peripheral vascular disorder	positive	9	1	2	1	-1
+Dextroamphetamine	dexamfetamine	Priapism	positive	4	1	1	1	0
+Dextroamphetamine	dexamfetamine	Thrombocytopenia	negative	10	45	45	45	0
+Emtricitabine	emtricitabine	Nephrotic Syndrome	positive	9	1	1	1	0
+Emtricitabine	emtricitabine	Thrombotic microangiopathy	negative	11	45	45	45	0
+Exemestane	exemestane	Priapism	negative	4	45	45	45	0
+Exemestane	exemestane	Pruritis	positive	22	45	45	45	0
+Exemestane	exemestane	Severe bullous dermatitis	negative	4	45	45	45	0
+Exemestane	exemestane	Urticaria	positive	23	45	45	45	0
+Fenofibrate	fenofibrate	Anaphylaxis	negative	6	45	45	45	0
+Fenofibrate	fenofibrate	Severely depressed HDL cholesterol	positive	7	1	1	1	0
+Fidaxomicin	fidaxomicin	Angioedema	positive	33	45	45	45	0
+Fidaxomicin	fidaxomicin	Dyspnea	positive	2	45	45	45	0
+Fidaxomicin	fidaxomicin	Palpitations	negative	2	45	45	45	0
+Fidaxomicin	fidaxomicin	Priapism	negative	4	45	45	45	0
+Guanfacine	guanfacine	Hallucinations	positive	10	1	1	1	0
+Guanfacine	guanfacine	Urticaria	negative	23	45	45	45	0
+Ketoconazole	ketoconazole	Anaphylaxis	positive	6	45	45	45	0
+Ketoconazole	ketoconazole	Hematopoietic disorders	negative	11	1	1	1	0
+Ketoconazole	ketoconazole	Liver damage	positive	44	1	1	1	0
+Ketoconazole	ketoconazole	Vasculitis	negative	38	1	1	1	0
+Lacosamide	lacosamide	Anaphylaxis	negative	6	45	45	45	0
+Lacosamide	lacosamide	Bradycardia	positive	11	1	1	1	0
+Lacosamide	lacosamide	Gastrooesophageal reflux disease (GERD)	negative	1	45	45	45	0
+Lacosamide	lacosamide	Hallucinations	positive	10	1	1	1	0
+Lacosamide	lacosamide	Osteonecrosis of the jaw	negative	2	45	45	45	0
+Levalbuterol	levosalbutamol	Dysphonia	positive	4	1	1	1	0
+Levalbuterol	levosalbutamol	Eosinophilic pneumonia	negative	14	2	1	2	1
+Levalbuterol	levosalbutamol	Gastrooesophageal reflux disease (GERD)	positive	1	1	1	1	0
+Levalbuterol	levosalbutamol	Hematopoietic disorders	negative	11	45	45	45	0
+Levalbuterol	levosalbutamol	Severe bullous dermatitis	negative	4	45	45	45	0
+Levetiracetam	levetiracetam	Dyspnea	negative	2	45	45	45	0
+Levetiracetam	levetiracetam	Movement disorders	positive	57	45	45	45	0
+Levetiracetam	levetiracetam	Tachycardia	negative	17	45	45	45	0
+Levocetirizine	levocetirizine	Movement disorders	positive	57	45	45	45	0
+Levocetirizine	levocetirizine	Severe bullous dermatitis	negative	4	1	1	1	0
+Lisdexamfetamine	lisdexamfetamine	Dysphonia	negative	4	45	45	45	0
+Lisdexamfetamine	lisdexamfetamine	Liver damage	negative	44	45	45	45	0
+Lisdexamfetamine	lisdexamfetamine	Peripheral vascular disorder	positive	9	1	1	1	0
+Lisdexamfetamine	lisdexamfetamine	Priapism	positive	4	18	18	18	0
+Lisdexamfetamine	lisdexamfetamine	Pruritis	negative	22	45	45	45	0
+Lisinopril	lisinopril	Hallucinations	positive	10	45	45	45	0
+Lisinopril	lisinopril	Hypothyroidism	negative	16	5	3	5	2
+Mesalamine	mesalazine	Anaphylaxis	positive	6	45	45	45	0
+Mesalamine	mesalazine	Drug reaction with eosinophilia and systemic symptoms (DRESS)	positive	4	45	45	45	0
+Mesalamine	mesalazine	Hallucinations	negative	10	45	45	45	0
+Mesalamine	mesalazine	QT prolongation	negative	5	45	45	45	0
+Mesalamine	mesalazine	Severe bullous dermatitis	positive	4	45	45	45	0
+Mesalamine	mesalazine	Taste disorders	negative	5	45	45	45	0
+Methamphetamine	metamfetamine	Drug reaction with eosinophilia and systemic symptoms (DRESS)	negative	4	45	45	45	0
+Methamphetamine	metamfetamine	Hypercalcemia	negative	4	45	45	45	0
+Methamphetamine	metamfetamine	Peripheral vascular disorder	positive	9	45	45	45	0
+Methamphetamine	metamfetamine	Priapism	positive	4	39	39	39	0
+Methylphenidate	methylphenidate	Hypothyroidism	negative	16	45	45	45	0
+Methylphenidate	methylphenidate	Nightmares	negative	2	9	9	9	0
+Methylphenidate	methylphenidate	Peripheral vascular disorder	positive	9	22	23	23	-1
+Methylphenidate	methylphenidate	Priapism	positive	4	1	1	1	0
+Niacin	vitamin b3	Coronary Heart Disease	positive	10	6	5	6	1
+Niacin	vitamin b3	Hallucinations	negative	10	45	45	45	0
+Nitrofurantoin	nitrofurantoin	Bradycardia	negative	11	1	1	1	0
+Nitrofurantoin	nitrofurantoin	Vasculitis	positive	38	1	1	1	0
+Olmesartan	olmesartan	Dysphonia	negative	4	45	45	45	0
+Olmesartan	olmesartan	Sprue-like enteropathy	positive	4	1	1	1	0
+Ondansetron	ondansetron	Nocturnal enuresis	negative	2	1	1	1	0
+Ondansetron	ondansetron	Peripheral vascular disorder	negative	9	1	1	1	0
+Ondansetron	ondansetron	Severe bullous dermatitis	positive	4	1	1	1	0
+Oxcarbazepine	oxcarbazepine	Hypothyroidism	positive	16	43	43	43	0
+Oxcarbazepine	oxcarbazepine	Nocturnal enuresis	negative	2	1	1	1	0
+Pantoprazole	pantoprazole	Dyspnea	negative	2	26	6	6	20
+Pantoprazole	pantoprazole	Hematopoietic disorders	positive	11	1	1	1	0
+Pantoprazole	pantoprazole	QT prolongation	negative	5	1	1	1	0
+Pantoprazole	pantoprazole	Taste disorders	positive	5	45	45	45	0
+Pazopanib	pazopanib	Angioedema	negative	33	45	45	45	0
+Pazopanib	pazopanib	Thrombotic microangiopathy	positive	11	45	45	45	0
+Ponatinib	ponatinib	Drug reaction with eosinophilia and systemic symptoms (DRESS)	negative	4	45	45	45	0
+Ponatinib	ponatinib	Ocular Toxicity	positive	124	45	45	45	0
+Rilpivirine	rilpivirine	Drug reaction with eosinophilia and systemic symptoms (DRESS)	negative	4	45	45	45	0
+Rilpivirine	rilpivirine	Hallucinations	negative	10	1	1	1	0
+Rilpivirine	rilpivirine	Nephrotic Syndrome	positive	9	12	11	12	1
+Rosuvastatin	rosuvastatin	Movement disorders	negative	57	45	45	43	0
+Rosuvastatin	rosuvastatin	Peripheral vascular disorder	negative	9	1	1	1	0
+Rosuvastatin	rosuvastatin	Thrombocytopenia	positive	10	45	45	45	0
+Solifenacin	solifenacin	Atrial fibrillation	positive	5	45	45	45	0
+Solifenacin	solifenacin	Nephrotic Syndrome	negative	9	45	45	45	0
+Solifenacin	solifenacin	Palpitations	positive	2	45	45	45	0
+Solifenacin	solifenacin	Priapism	negative	4	45	45	45	0
+Solifenacin	solifenacin	Sprue-like enteropathy	negative	4	45	45	45	0
+Solifenacin	solifenacin	Tachycardia	positive	17	45	45	45	0
+Solifenacin	solifenacin	Taste disorders	negative	5	45	45	45	0
+Sorafenib	sorafenib	Osteonecrosis of the jaw	positive	2	1	1	1	0
+Sorafenib	sorafenib	Peripheral vascular disorder	negative	9	31	32	32	-1
+Sulfamethoxazole	sulfamethoxazole	Hemophilia A	negative	5	7	9	7	-2
+Sulfamethoxazole	sulfamethoxazole	QT prolongation	positive	5	15	15	15	0
+Sunitinib	sunitinib	Biliary tract disorders	positive	4	15	4	6	11
+Sunitinib	sunitinib	Priapism	negative	4	45	45	45	0
+Tenofovir Disoproxil	tenofovir	Nephrotic Syndrome	positive	9	1	1	1	0
+Tenofovir Disoproxil	tenofovir	Peripheral vascular disorder	negative	9	45	45	45	0
+Terbinafine	terbinafine	Drug reaction with eosinophilia and systemic symptoms (DRESS)	positive	4	45	45	45	0
+Terbinafine	terbinafine	Peripheral vascular disorder	negative	9	1	1	1	0
+Trimethoprim	trimethoprim	Ocular Toxicity	negative	124	45	45	45	0
+Trimethoprim	trimethoprim	Peripheral vascular disorder	negative	9	1	45	1	-44
+Trimethoprim	trimethoprim	QT prolongation	positive	5	15	15	15	0
+Vigabatrin	vigabatrin	Atrial fibrillation	negative	5	45	45	45	0
+Vigabatrin	vigabatrin	Drug reaction with eosinophilia and systemic symptoms (DRESS)	negative	4	45	45	45	0
+Vigabatrin	vigabatrin	Severe bullous dermatitis	positive	4	45	45	45	0
+Zaleplon	zaleplon	Nephrotic Syndrome	negative	9	45	45	45	0
+Zaleplon	zaleplon	Nightmares	positive	2	1	1	1	0
+Zaleplon	zaleplon	Severe bullous dermatitis	negative	4	45	45	45	0

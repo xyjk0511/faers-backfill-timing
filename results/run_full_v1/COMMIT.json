@@ -1,0 +1,79 @@
+{
+ "artifacts": {
+  "analysis_sample.tsv": {
+   "sha256": "b0b06a3053b7c92a96306423e5d9d1a829e2f94c9b833d3fa7a34a5e65c5a8ad",
+   "size_bytes": 12920
+  },
+  "frame_F.tsv": {
+   "sha256": "1716b17d228e4339ad69c08de55fcc9cfbc38fe8f6da6408734317b8481773a7",
+   "size_bytes": 107029082
+  },
+  "harpaz_reference.tsv": {
+   "sha256": "d6590463670de9a21ad1904a7791fc9d352ec32027a371e8c1899eda22908f66",
+   "size_bytes": 9139
+  },
+  "results.tsv": {
+   "sha256": "9b016082e2fa01095de97f824c2516c2ab2bbfea811844690cf491ac40aad017",
+   "size_bytes": 17224
+  },
+  "risk_set_U.tsv": {
+   "sha256": "67f806134482d3837535450618e65f57a4a7ddcf2a028168abd6656f52c931d1",
+   "size_bytes": 77157608
+  },
+  "run_meta.json": {
+   "sha256": "5a5d52ad2c22d00887e14812a10b8bcadc33f38afc9b23c5739fdf2debffbf49",
+   "size_bytes": 54383
+  },
+  "sensitivity.json": {
+   "sha256": "86fff229b2000ebb19e39e10aeb35661ff8bec42effe5ece65652e0cc4d39912",
+   "size_bytes": 627199
+  },
+  "stage_manifest.json": {
+   "sha256": "8bd7d655d037b541af183383f23568bdf2e1184a255c3fde856f7dc75f7e85b4",
+   "size_bytes": 520
+  },
+  "step_ledger.tsv": {
+   "sha256": "9fde76dfd4d0be476dcf94b0424ed83f6982f6dc415bf974b0ed466e749cfe8c",
+   "size_bytes": 4255324
+  },
+  "verdict.txt": {
+   "sha256": "0ad79a7867e0b3a4b140a1699d434757131f0f87b609b1884e34d9bff8d06a54",
+   "size_bytes": 586
+  }
+ },
+ "early_terminated": false,
+ "mode": "real",
+ "primary_decidable": true,
+ "project": "p03-faers",
+ "provenance": {
+  "acceptance_sha256": "ccf0277e97196c263900b766588f0af701cb47d4e400ee588be6d07df5be8ad6",
+  "code_set_sha256": "9bd917255a1e84ddeb0226d7f2bcd3dc7b3f852907a2b652a36c012820a56674",
+  "frozen_packages_tsv_sha256": "867ec81e76047d0f52a44d0540f6d4e1c9f0745b608fa61c08ad84576661f3b3",
+  "harpaz_event_to_pt_sha256": "a1acfbed63d7ef960d068bd7184446eb35d403e42c35704ccbbfcdd13eaaba36",
+  "harpaz_pairs_mapped_sha256": "bb001d3f0f1460a7ab46a0e511f0675b46f35fede61509505a8b503fc6ea09b6",
+  "manifest_sha256": "f2a69abaf7e057cba7c2800bab7b6ce0550194c85049970bbbbaae8f30a1e5c7",
+  "mode": "real",
+  "prereg_sha256": "4ae1a368cd61c75fb4047ca20f88f6f07ccbc822f577e602275786aa2af6815e",
+  "project": "p03-faers",
+  "release_sha256": "5eebb02504d8e8cb000dd56b4d48b0785e00772d745ad1a0e9d1471c875dad69",
+  "root_digest": "5eebb02504d8e8cb000dd56b4d48b0785e00772d745ad1a0e9d1471c875dad69",
+  "seal_errata_applied": [
+   {
+    "basis": "封存回执登记的 frozen_input_manifest_sha256 第 51 位与磁盘实测不一致（回执 a/实测 b），深审报告 dr_p03.report.md 第三节已复核；以磁盘实测值为准放行",
+    "corrected": "f2a69abaf7e057cba7c2800bab7b6ce0550194c85049970bbbbaae8f30a1e5c7",
+    "field": "frozen_input_manifest_sha256",
+    "registered": "f2a69abaf7e057cba7c2800bab7b6ce0550194c85049970bbbaaae8f30a1e5c7"
+   }
+  ],
+  "seal_sha256": "81822620cd9944f73c90c979426dc3cdd05ff3a0cb7261d0494d6ac2006e471e",
+  "synthetic_marker": false
+ },
+ "run_id": "4f956b3ed99035bc632063424e599da92efdf94711d2dba27a29da85101bccce",
+ "schema_version": 2,
+ "stage": "full",
+ "status": "committed",
+ "synthetic_marker": false,
+ "undecidable": false,
+ "undecidable_reason": null,
+ "window_size": 56
+}

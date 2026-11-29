@@ -1,0 +1,51 @@
+timing_synthetic.txt — 较大合成集合的端到端耗时、峰值内存与正式规模外推
+
+== 实测（本机，Windows 11，Python 3.12.10 -I）==
+合成集合：make_synthetic.py --timing，56 个包，492,178 个 caseid
+（每条链 + 每包 20 个背景 + 每包约 8,929 个计时随机病例；每病例 1 条 DRUG、1 条 REAC）。
+run_main.py --timing 完整跑通 步骤 1–6 + 步骤 7 的 Q 扫描（A、B 两路）。
+
+结果（tests/_timing/out/run_meta.json 的 timing 字段）：
+  elapsed_sec      = 207.2 秒（约 3.5 分钟）
+  peak_traced_MB   = 3007.8 MB（tracemalloc 峰值，约 3.0 GB）
+  n_caseids        = 492,178
+  F = 1325 对、U = 6、r = 6、g_lock = 56、H = 44
+
+== 正式规模（PACKAGES.tsv 实测行数合计）==
+  DEMO  = 20,957,628 行（≈ caseid 上界）
+  DRUG  = 86,179,257 行
+  REAC  = 67,622,618 行
+  三表合计约 1.75 亿行；56 个包总大小 3.11 GB（压缩）。
+
+== 外推假设 ==
+1. 时间与内存主要由“读包 + 建 CaseStore”决定：DEMO 行数决定 caseid 数，
+   DRUG/REAC 行数决定 ingest 的逐行耗时。步骤 4–7 的耗时取决于 |F|、|U|、
+   切片大小；F/U 是数据依赖的，合成世界无法代表真实 |F|，故时间外推只
+   外推 ingest+finalize 部分，步骤 4–7 单列。
+2. ingest 大致随三表总行数线性；finalize 随 caseid 数近似线性
+   （变化点压缩后，每 caseid 的 A 可见序列长度 = 记录次数+删除次数，
+   远小于 g_lock）。
+3. 内存峰值来自：raw 里每 caseid 每出现包一条 CaseRecord（~ DEMO 行数）、
+   字典表 IngredientMap（真实 858,572 键，合成只 90 键——真实词典另加
+   约 0.5–1 GB）、以及步骤 4/5/7 的倒排索引（pair_index：每 (path,g) 切片的
+   成分→caseid、PT→caseid 集合，规模随可见病例数与其成分/PT 基数）。
+
+== 估算 ==
+计时集 49.2 万 caseid、三表约 150 万行 → 207 s / 3.0 GB。
+行数放大因子：DRUG 86.2M/0.5M ≈ 172×、REAC 67.6M/0.5M ≈ 135×；
+取线性放大（ingest 为主）：
+  时间   ≈ 207 s × (1.75 亿 / 1.5 百万) ≈ 207 × 117 ≈ 24,200 s ≈ 6.7 小时。
+  考虑 zip 解压和更大 dict 的常数项，按 6–10 小时估。
+内存：
+  CaseRecord 主体随 DEMO 行数：20.96M / 0.492M ≈ 42.6×
+  → raw/timeline 部分 ≈ 3.0 GB × (21M/0.49M 中 CaseRecord 占比约 2/3)
+    ≈ 3.0 × 28 ≈ 85 GB 的粗上界偏保守；更合理的中位估计：
+    每 CaseRecord（slots 对象 + 两个 frozenset + 字符串）约 600–900 B，
+    21M 条 ≈ 13–19 GB；加上倒排索引（按切片病例数 × 平均每病例成分/PT 数）
+    约再 10–20 GB；词典 0.5–1 GB。合计估 25–40 GB。
+  → 单机 32 GB 偏紧、64 GB 可跑；或把 pair_index 改成只建目标对涉及键
+    的稀疏索引可显著省内存（当前实现为正确性优先，未做此项优化）。
+
+结论：正式规模在单机上可运行（约半天以内、内存 32–64 GB 量级），
+其中 ingest+finalize 约占总耗时的绝大部分；若内存不足，优先优化
+pair_index 为稀疏/按需索引。
